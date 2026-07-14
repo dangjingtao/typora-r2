@@ -1,0 +1,18 @@
+{
+  "name": "typora-r2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Mira x Tomz Dang<dangjingtao@163.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1086.0",
+    "dotenv": "^17.4.2",
+    "sharp": "^0.35.3"
+  }
+}
